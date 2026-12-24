@@ -1,0 +1,81 @@
+﻿<Window x:Class="ORFTPUpload.Choice_1"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ORFTPUpload"
+        mc:Ignorable="d"
+        Title="Image package to GROUP0 or GROUP1" Height="620.5" Width="650"  Background="Ivory" WindowStartupLocation="CenterScreen" MinHeight="450" ResizeMode="NoResize" Closed="Window_Closed">
+
+    
+    
+    <Border Padding="10">
+        <StackPanel>
+
+            <local:UserControlHeader x:Name="headerControl"></local:UserControlHeader>
+
+
+            <!--<Grid Margin="0 0 0 20">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <Image Grid.Column="0" x:Name="imgCompLogo" Source="images/logo-web-PD.png" Width="300" HorizontalAlignment="Left" />
+                <Image Grid.Column="1" x:Name="imgHomebtn" Source="images/homeIcon.png" Width="50" HorizontalAlignment="Right" MouseUp="imgHomebtn_MouseUp" MouseEnter="imgHomebtn_MouseEnter" MouseLeave="imgHomebtn_MouseLeave"   />
+            </Grid>-->
+
+
+            <Grid >
+                <TextBlock Text="Official Records Images for a specific recording date will be
+uploaded to the Public's external FTP Server and the
+Partner Agency's FTP Server.  On the Public's FTP Server
+an older file must be deleted to make room for the new
+file." TextWrapping="Wrap" FontSize="14"/>
+            </Grid>
+
+            
+            <TextBlock x:Name="ch1_txtSelectReport" Text="Select EagleRecorder report" Margin="0 10 0 5"/>
+          
+            <!--<TextBox Padding="2" x:Name="txt_ch1ReportNum"/>-->
+            <ComboBox x:Name="ch1_DDReportNum"/>
+
+            <TextBlock Text="Enter Recording Date to upload (i.e. 2008-06-01)" Margin="0 10 0 5"/>
+            <TextBox Padding="2" x:Name="txt_ch1DateToUpload"/>
+            <!--<ComboBox x:Name="ch1_DDuploadDate"></ComboBox>-->
+
+            <TextBlock Text="Enter Recording Date to delete (i.e. 2008-06-01)" Margin="0 10 0 5"/>
+            <TextBox Padding="2" x:Name="txt_ch1DateToDelete"/>
+
+            <TextBlock Margin="0 10 0 5" Text="Are these REDACTED OR UNREDACTED images?"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <RadioButton Grid.Column="0" x:Name="rdRedacted" Content="Redacted(1)" Checked="rdRedacted_Checked"/>
+                <RadioButton Grid.Column="1" x:Name="rdUnredacted" Content="Unredacted(0)" Checked="rdUnredacted_Checked"/>
+            </Grid>
+
+            <Button x:Name="ch1_btnsubmit" Content="Submit" Margin="0 20 0 10" Click="ch1_btnsubmit_Click"></Button>
+
+            <!--<TextBlock x:Name="txtCurrentStatus" Text="" />
+
+            <StackPanel x:Name="stackZipStatus" Visibility="Hidden" >
+        
+            <TextBlock x:Name="txtlabelFileName" Text="Filename" Margin="0 0 0 10"/>
+            <TextBlock x:Name="txtlabelWriting" Text="Filename" Margin="0 0 0 10"/>
+
+            <ProgressBar x:Name="progressBar1" MinHeight="20" Margin="0 0 0 10"/>
+
+            <ProgressBar x:Name="progressBar2" MinHeight="20" Margin="0 0 0 10"/>
+                
+            </StackPanel>-->
+            <local:UserControlUploadFooter x:Name="footerControlUpload"></local:UserControlUploadFooter>
+            
+        </StackPanel>
+
+    </Border>
+</Window>

@@ -1,0 +1,57 @@
+﻿<Window x:Class="ORFTPUpload.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ORFTPUpload"
+        mc:Ignorable="d"
+        Title="Official Records FTP Upload" Height="500" Width="650" Background="Ivory" ResizeMode="NoResize" Icon="images/homeIcon.png" WindowStartupLocation="CenterScreen" Closed="Window_Closed">
+
+    <Border Padding="10">
+
+        <StackPanel>
+
+         
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="503*"/>
+                    <ColumnDefinition Width="119*"/>
+                </Grid.ColumnDefinitions>
+                <Image Grid.Column="0" Margin="20 0 0 0" x:Name="imgCompLogo" Source="images/logo-web-PD.png" Width="300" HorizontalAlignment="Left" />
+                <Image Grid.Column="1" x:Name="imgExitApp" Source="Images/exitApp.png" Width="100" Cursor="Hand" MouseUp="imgExitApp_MouseUp"/>
+            </Grid>
+
+            <Grid>
+
+                <Button x:Name="btnChoice1" Margin="20,35,10,20" Content="Image package to GROUP0 or GROUP1" FontSize="16" Grid.ColumnSpan="3" Click="btnChoice1_Click_1"/>
+            </Grid>
+
+            <Grid>
+                <Button Margin="20 10 10 20" Content="Index Data package to GROUP2" FontSize="16" Click="btnChoice2_Click_2"/>
+            </Grid>
+
+
+            <Grid>
+                <Button Margin="20 10 10 20" Content="Plat/Condo/Map Image package to GROUP3" FontSize="16" IsEnabled="False"/>
+            </Grid>
+
+
+            <Grid>
+                <Button Margin="20 10 10 20" Content="Plat/Condo/Map Image package to GROUP3" FontSize="16" IsEnabled="False"/>
+            </Grid>
+
+            <Grid>
+                <Button Margin="20 10 10 20" Content="Special package to GROUP4" FontSize="16" IsEnabled="False"/>
+            </Grid>
+
+            <Grid>
+                <Button Margin="20 10 10 50" Content="FACC package" FontSize="16" IsEnabled="False"/>
+            </Grid>
+
+
+
+        </StackPanel>
+
+    </Border>
+
+</Window>

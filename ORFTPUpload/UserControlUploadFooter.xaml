@@ -1,0 +1,36 @@
+﻿<UserControl x:Class="ORFTPUpload.UserControlUploadFooter"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+             xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+             xmlns:local="clr-namespace:ORFTPUpload"
+             mc:Ignorable="d" 
+             d:DesignHeight="300" d:DesignWidth="300">
+    
+    
+    <Grid>
+
+        <StackPanel>
+            <TextBlock x:Name="txtCurrentStatus" Text="" />
+
+
+            <TextBlock x:Name="txtStatusHCPCopy" Text=""/>
+
+            <ProgressBar x:Name="pbarHCPCopy" MinHeight="20" Margin="0 0 0 10"/>
+
+
+
+            <StackPanel x:Name="stackZipStatus" Visibility="Hidden" >
+
+            <TextBlock x:Name="txtlabelFileName" Text="Filename" Margin="0 0 0 10"/>
+            <TextBlock x:Name="txtlabelWriting" Text="Filename" Margin="0 0 0 10"/>
+
+            <ProgressBar x:Name="progressBar1" MinHeight="20" Margin="0 0 0 10"/>
+
+            <ProgressBar x:Name="progressBar2" MinHeight="20" Margin="0 0 0 10"/>
+
+        </StackPanel>
+            
+        </StackPanel>
+    </Grid>
+</UserControl>

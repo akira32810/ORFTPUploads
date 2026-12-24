@@ -1,0 +1,258 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="15.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <Import Project="..\packages\Costura.Fody.3.3.3\build\Costura.Fody.props" Condition="Exists('..\packages\Costura.Fody.3.3.3\build\Costura.Fody.props')" />
+  <Import Project="$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props" Condition="Exists('$(MSBuildExtensionsPath)\$(MSBuildToolsVersion)\Microsoft.Common.props')" />
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProjectGuid>{CE64E5A8-B4E2-497C-94DF-5944BD324F21}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <RootNamespace>ORFTPUpload</RootNamespace>
+    <AssemblyName>ORFTPUpload</AssemblyName>
+    <TargetFrameworkVersion>v4.6.1</TargetFrameworkVersion>
+    <FileAlignment>512</FileAlignment>
+    <ProjectTypeGuids>{60dc8134-eba5-43b8-bcc9-bb4bc16c2548};{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}</ProjectTypeGuids>
+    <WarningLevel>4</WarningLevel>
+    <AutoGenerateBindingRedirects>true</AutoGenerateBindingRedirects>
+    <NuGetPackageImportStamp>
+    </NuGetPackageImportStamp>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <PlatformTarget>AnyCPU</PlatformTarget>
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>or_icon_LEr_icon.ico</ApplicationIcon>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Costura, Version=3.3.3.0, Culture=neutral, PublicKeyToken=9919ef960d84173d, processorArchitecture=MSIL">
+      <HintPath>..\packages\Costura.Fody.3.3.3\lib\net40\Costura.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.dll</HintPath>
+    </Reference>
+    <Reference Include="EntityFramework.SqlServer, Version=6.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089, processorArchitecture=MSIL">
+      <HintPath>..\packages\EntityFramework.6.2.0\lib\net45\EntityFramework.SqlServer.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json, Version=12.0.0.0, Culture=neutral, PublicKeyToken=30ad4fe6b2a6aeed, processorArchitecture=MSIL">
+      <HintPath>..\packages\Newtonsoft.Json.12.0.2\lib\net45\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet, Version=2016.1.0.0, Culture=neutral, PublicKeyToken=1cee9f8bde3db106, processorArchitecture=MSIL">
+      <HintPath>..\packages\SSH.NET.2016.1.0\lib\net40\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp, Version=106.6.9.0, Culture=neutral, PublicKeyToken=598062e77f915f75, processorArchitecture=MSIL">
+      <HintPath>..\packages\RestSharp.106.6.9\lib\net452\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.ComponentModel.DataAnnotations" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="System.Security" />
+    <Reference Include="System.ValueTuple, Version=4.0.3.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.ValueTuple.4.5.0\lib\net461\System.ValueTuple.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Xml" />
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="System.Core" />
+    <Reference Include="System.Xml.Linq" />
+    <Reference Include="System.Data.DataSetExtensions" />
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Xaml">
+      <RequiredTargetFramework>4.0</RequiredTargetFramework>
+    </Reference>
+    <Reference Include="WindowsBase" />
+    <Reference Include="PresentationCore" />
+    <Reference Include="PresentationFramework" />
+  </ItemGroup>
+  <ItemGroup>
+    <ApplicationDefinition Include="App.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </ApplicationDefinition>
+    <Compile Include="BusinessClass\CleanupFiles.cs" />
+    <Compile Include="BusinessClass\CopyToHCP.cs" />
+    <Compile Include="BusinessClass\CopyToHCP_RestFul.cs" />
+    <Compile Include="BusinessClass\DBHandler.cs" />
+    <Compile Include="BusinessClass\EmailClass.cs" />
+    <Compile Include="BusinessClass\Parse_data_txt_group_zero.cs" />
+    <Compile Include="BusinessClass\sftp.cs" />
+    <Compile Include="Context\LogContext.cs" />
+    <Compile Include="LogView.xaml.cs">
+      <DependentUpon>LogView.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Model\LogData.cs" />
+    <Compile Include="Model\MFMetadata.cs" />
+    <Compile Include="UserControlHeader.xaml.cs">
+      <DependentUpon>UserControlHeader.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="UserControlUploadFooter.xaml.cs">
+      <DependentUpon>UserControlUploadFooter.xaml</DependentUpon>
+    </Compile>
+    <Page Include="Choice_1.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="Choice_2.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="LogView.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="MainWindow.xaml">
+      <Generator>MSBuild:Compile</Generator>
+      <SubType>Designer</SubType>
+    </Page>
+    <Compile Include="App.xaml.cs">
+      <DependentUpon>App.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="BusinessClass\ParsePFA.cs" />
+    <Compile Include="Model\DtypeNames.cs" />
+    <Compile Include="Model\PFAProperties.cs" />
+    <Compile Include="BusinessClass\ftp.cs" />
+    <Compile Include="BusinessClass\logFile.cs" />
+    <Compile Include="BusinessClass\Validations.cs" />
+    <Compile Include="BusinessClass\zipDotNetZip.cs" />
+    <Compile Include="Choice_1.xaml.cs">
+      <DependentUpon>Choice_1.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="Choice_2.xaml.cs">
+      <DependentUpon>Choice_2.xaml</DependentUpon>
+    </Compile>
+    <Compile Include="CustomClass\AppCustom.cs" />
+    <Compile Include="dotNetZip\ComHelper.cs" />
+    <Compile Include="dotNetZip\Crc32.cs" />
+    <Compile Include="dotNetZip\Deflate.cs" />
+    <Compile Include="dotNetZip\DeflateStream.cs" />
+    <Compile Include="dotNetZip\EncryptionAlgorithm.cs" />
+    <Compile Include="dotNetZip\Events.cs" />
+    <Compile Include="dotNetZip\Exceptions.cs" />
+    <Compile Include="dotNetZip\ExtractExistingFileAction.cs" />
+    <Compile Include="dotNetZip\FileSelector.cs" />
+    <Compile Include="dotNetZip\GZipStream.cs" />
+    <Compile Include="dotNetZip\Inflate.cs" />
+    <Compile Include="dotNetZip\InfTree.cs" />
+    <Compile Include="dotNetZip\OffsetStream.cs" />
+    <Compile Include="dotNetZip\ParallelDeflateOutputStream.cs" />
+    <Compile Include="dotNetZip\Shared.cs" />
+    <Compile Include="dotNetZip\Tree.cs" />
+    <Compile Include="dotNetZip\WinZipAes.cs" />
+    <Compile Include="dotNetZip\ZipConstants.cs" />
+    <Compile Include="dotNetZip\ZipCrypto.cs" />
+    <Compile Include="dotNetZip\ZipDirEntry.cs" />
+    <Compile Include="dotNetZip\ZipEntry.cs" />
+    <Compile Include="dotNetZip\ZipEntry.Extract.cs" />
+    <Compile Include="dotNetZip\ZipEntry.Read.cs" />
+    <Compile Include="dotNetZip\ZipEntry.Write.cs" />
+    <Compile Include="dotNetZip\ZipEntrySource.cs" />
+    <Compile Include="dotNetZip\ZipErrorAction.cs" />
+    <Compile Include="dotNetZip\ZipFile.AddUpdate.cs" />
+    <Compile Include="dotNetZip\ZipFile.Check.cs" />
+    <Compile Include="dotNetZip\ZipFile.cs" />
+    <Compile Include="dotNetZip\ZipFile.Events.cs" />
+    <Compile Include="dotNetZip\ZipFile.Extract.cs" />
+    <Compile Include="dotNetZip\ZipFile.Read.cs" />
+    <Compile Include="dotNetZip\ZipFile.Save.cs" />
+    <Compile Include="dotNetZip\ZipFile.SaveSelfExtractor.cs" />
+    <Compile Include="dotNetZip\ZipFile.Selector.cs" />
+    <Compile Include="dotNetZip\ZipFile.x-IEnumerable.cs" />
+    <Compile Include="dotNetZip\ZipInputStream.cs" />
+    <Compile Include="dotNetZip\ZipOutputStream.cs" />
+    <Compile Include="dotNetZip\ZipSegmentedStream.cs" />
+    <Compile Include="dotNetZip\Zlib.cs" />
+    <Compile Include="dotNetZip\ZlibBaseStream.cs" />
+    <Compile Include="dotNetZip\ZlibCodec.cs" />
+    <Compile Include="dotNetZip\ZlibConstants.cs" />
+    <Compile Include="dotNetZip\ZlibStream.cs" />
+    <Compile Include="MainWindow.xaml.cs">
+      <DependentUpon>MainWindow.xaml</DependentUpon>
+      <SubType>Code</SubType>
+    </Compile>
+    <Page Include="UserControlHeader.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+    <Page Include="UserControlUploadFooter.xaml">
+      <SubType>Designer</SubType>
+      <Generator>MSBuild:Compile</Generator>
+    </Page>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Properties\AssemblyInfo.cs">
+      <SubType>Code</SubType>
+    </Compile>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <None Include="dotNetZip\Migrated rules for Zip Partial DLL.ruleset" />
+    <None Include="option2\~%24Current group 2 %28index data%29 export conversion to PFA example 1.xlsx" />
+    <None Include="option2\~%24RPT2262S1001.xlsx" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\logo-web-PD.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\homeIcon.png" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="BusinessClass\ftpusageHelp.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="dotNetZip\LICENSE.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="or_icon_LEr_icon.ico" />
+  </ItemGroup>
+  <ItemGroup>
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="images\exitApp.png" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
+  <Import Project="..\packages\Fody.4.2.1\build\Fody.targets" Condition="Exists('..\packages\Fody.4.2.1\build\Fody.targets')" />
+  <Target Name="EnsureNuGetPackageBuildImports" BeforeTargets="PrepareForBuild">
+    <PropertyGroup>
+      <ErrorText>This project references NuGet package(s) that are missing on this computer. Use NuGet Package Restore to download them.  For more information, see http://go.microsoft.com/fwlink/?LinkID=322105. The missing file is {0}.</ErrorText>
+    </PropertyGroup>
+    <Error Condition="!Exists('..\packages\Fody.4.2.1\build\Fody.targets')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Fody.4.2.1\build\Fody.targets'))" />
+    <Error Condition="!Exists('..\packages\Costura.Fody.3.3.3\build\Costura.Fody.props')" Text="$([System.String]::Format('$(ErrorText)', '..\packages\Costura.Fody.3.3.3\build\Costura.Fody.props'))" />
+  </Target>
+</Project>

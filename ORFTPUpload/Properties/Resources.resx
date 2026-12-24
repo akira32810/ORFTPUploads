@@ -1,0 +1,323 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="DTypes" xml:space="preserve">
+    <value>[
+	{
+		"SNDTypes":"A",
+		"FNDTypes":"Assignment"
+	},
+	{
+		"SNDTypes":"AFF",
+		"FNDTypes":"Affidavit"
+	},
+	{
+		"SNDTypes":"AGM",
+		"FNDTypes":"Agreement"
+	},
+	{
+		"SNDTypes":"AGMD",
+		"FNDTypes":"AgreementforDeed"
+	},
+	{
+		"SNDTypes":"BND",
+		"FNDTypes":"Bond"
+	},
+	{
+		"SNDTypes":"CCJ",
+		"FNDTypes":"CertifiedCopyofJudgment"
+	},
+	{
+		"SNDTypes":"CONDRW",
+		"FNDTypes":"CondoDrawing"
+	},
+	{
+		"SNDTypes":"CONR",
+		"FNDTypes":"CondoRelated"
+	},
+	{
+		"SNDTypes":"CP",
+		"FNDTypes":"CourtPaper"
+	},
+	{
+		"SNDTypes":"CTF",
+		"FNDTypes":"Certificate"
+	},
+	{
+		"SNDTypes":"D",
+		"FNDTypes":"Deed"
+	},
+	{
+		"SNDTypes":"DC",
+		"FNDTypes":"DeathCertificate"
+	},
+	{
+		"SNDTypes":"DM",
+		"FNDTypes":"DeedMortgage"
+	},
+	{
+		"SNDTypes":"DRCP",
+		"FNDTypes":"DomesticRelationsCourtPaper"
+	},
+	{
+		"SNDTypes":"DRD",
+		"FNDTypes":"DomesticRelationsDeed"
+	},
+	{
+		"SNDTypes":"EAS",
+		"FNDTypes":"Easement"
+	},
+	{
+		"SNDTypes":"FS",
+		"FNDTypes":"FinancingStatementUCC"
+	},
+	{
+		"SNDTypes":"GOVR",
+		"FNDTypes":"GovernmentRelated"
+	},
+	{
+		"SNDTypes":"J",
+		"FNDTypes":"Judgment"
+	},
+	{
+		"SNDTypes":"JVCP",
+		"FNDTypes":"JuvenileCourtPaper"
+	},
+	{
+		"SNDTypes":"LN",
+		"FNDTypes":"Lien"
+	},
+	{
+		"SNDTypes":"LP",
+		"FNDTypes":"LisPendens"
+	},
+	{
+		"SNDTypes":"M",
+		"FNDTypes":"Mortgage"
+	},
+	{
+		"SNDTypes":"MD",
+		"FNDTypes":"MilitaryDischarge"
+	},
+	{
+		"SNDTypes":"MHCP",
+		"FNDTypes":"MentalHealthCourtPaper"
+	},
+	{
+		"SNDTypes":"ML",
+		"FNDTypes":"MarriageLicense"
+	},
+	{
+		"SNDTypes":"MOD",
+		"FNDTypes":"Modification"
+	},
+	{
+		"SNDTypes":"NC",
+		"FNDTypes":"NoticeofCommencement"
+	},
+	{
+		"SNDTypes":"NOT",
+		"FNDTypes":"Notice"
+	},
+	{
+		"SNDTypes":"ORD",
+		"FNDTypes":"Order"
+	},
+	{
+		"SNDTypes":"PA",
+		"FNDTypes":"PowerofAttorney"
+	},
+	{
+		"SNDTypes":"PLAT",
+		"FNDTypes":"Plat"
+	},
+	{
+		"SNDTypes":"PLATR",
+		"FNDTypes":"PlatRelated"
+	},
+	{
+		"SNDTypes":"PRCP",
+		"FNDTypes":"ProbateCourtPaper"
+	},
+	{
+		"SNDTypes":"RST",
+		"FNDTypes":"Restriction"
+	},
+	{
+		"SNDTypes":"RWMAP",
+		"FNDTypes":"RightofWayMap"
+	},
+	{
+		"SNDTypes":"S",
+		"FNDTypes":"Satisfaction"
+	},
+	{
+		"SNDTypes":"TERM",
+		"FNDTypes":"Termination"
+	},
+	{
+		"SNDTypes":"TL",
+		"FNDTypes":"TransferofLien"
+	},
+	{
+		"SNDTypes":"VOID",
+		"FNDTypes":"Void"
+	}
+]</value>
+  </data>
+  <data name="HCPSearchFileExactXML" xml:space="preserve">
+    <value>&lt;queryRequest&gt;
+&lt;object&gt;
+&lt;query&gt;+"FileName.{FileName}.FileName" +"PageNum.{PageNum}.PageNum"
+&lt;/query&gt;
+&lt;objectProperties&gt;shred,retention&lt;/objectProperties&gt;
+&lt;sort&gt;changeTimeMilliseconds+desc&lt;/sort&gt;
+&lt;/object&gt;
+&lt;/queryRequest&gt;</value>
+    <comment>use replace {FileName} and {PageNum} with correct values</comment>
+  </data>
+  <data name="HCPSearchRecordingDateXMl" xml:space="preserve">
+    <value>&lt;queryRequest&gt;
+&lt;object&gt;
+&lt;query&gt;+"RecordingDate.{RecordingDate}T00:00:00.RecordingDate"&lt;/query&gt;
+&lt;count&gt;0&lt;/count&gt;
+&lt;contentProperties&gt;true&lt;/contentProperties&gt;
+&lt;/object&gt;
+&lt;/queryRequest&gt;</value>
+    <comment>replace {RecordingDate} with correct value</comment>
+  </data>
+  <data name="CreateContentClass" xml:space="preserve">
+    <value>&lt;?xml version="1.0" encoding="UTF-8" standalone="yes" ?&gt; 
+&lt;contentClass&gt; 
+    &lt;name&gt;MFDataCL&lt;/name&gt;	
+    &lt;contentProperties&gt; 
+			&lt;contentProperty&gt; 
+				&lt;name&gt;Recording_Date&lt;/name&gt; 
+				&lt;expression&gt;RecordingDate&lt;/expression&gt; 
+				&lt;type&gt;DATE&lt;/type&gt; 
+				&lt;multivalued&gt;false&lt;/multivalued&gt; 
+				&lt;format&gt;MM/dd/yyyy&lt;/format&gt; 
+			&lt;/contentProperty&gt;		
+	&lt;/contentProperties&gt;		
+	&lt;namespaces&gt;
+	&lt;name&gt;Microfilm&lt;/name&gt;
+	&lt;/namespaces&gt;
+&lt;/contentClass&gt;</value>
+  </data>
+</root>

@@ -1,0 +1,56 @@
+﻿<Window x:Class="ORFTPUpload.Choice_2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ORFTPUpload"
+        mc:Ignorable="d"
+       Title="Index Data package to GROUP2" Height="580" Width="650"  Background="Ivory" WindowStartupLocation="CenterScreen" MinHeight="450" ResizeMode="NoResize" Closed="Window_Closed">
+
+    <Border Padding="10">
+        <StackPanel>
+
+            <local:UserControlHeader x:Name="headerControl"></local:UserControlHeader>
+
+            <Grid >
+                <TextBlock Text="The Index Data for an Official Records Date will be uploaded to the Public's external FTP server" TextWrapping="Wrap" FontSize="14"/>
+            </Grid>
+
+
+            <TextBlock x:Name="ch2_txtSelectIndexData" Text="Select type of Index Data" Margin="0 10 0 5"/>
+
+            <Grid>
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                    <ColumnDefinition Width="*"/>
+                </Grid.ColumnDefinitions>
+
+                <RadioButton Grid.Column="0" x:Name="rdOneDay" Content="One Day" ClickMode="Release" Checked="rdOneDay_Checked"/>
+                <RadioButton Grid.Column="1" x:Name="rdConMonth" Content="Consolidated Monthly" ClickMode="Release" Checked="rdConMonth_Checked"/>
+                <RadioButton Grid.Column="2" x:Name="rdConYear" Content="Consolidated Yearly" ClickMode="Release" Checked="rdConYear_Checked"/>
+            </Grid>
+
+            <!--<TextBox Padding="2" x:Name="txt_ch1ReportNum"/>-->
+
+
+
+
+            <TextBlock Text="Select EagleRecorder report # (i.e. RPT001S0001)" Margin="0 10 0 5" x:Name="lblSelectRecorder"/>
+            <!--<TextBox Padding="2" x:Name="txt_ch2EagleRecorderReport"/>-->
+            <ComboBox x:Name="ch2_DDRecorderReport"></ComboBox>
+
+            <TextBlock Text="" Margin="0 10 0 5" x:Name="lblEnterDateUpload"/>
+            <TextBox Padding="2" x:Name="txt_ch2DateUpload"/>
+     
+
+
+
+            <Button x:Name="ch2_btnsubmit" Content="Submit" Margin="0 20 0 10" Click="ch2_btnsubmit_Click"></Button>
+            
+            <local:UserControlUploadFooter x:Name="footerControlUpload"></local:UserControlUploadFooter>
+
+        </StackPanel>
+
+    </Border>
+</Window>
